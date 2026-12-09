@@ -4,7 +4,6 @@ import datetime
 import requests
 import pyotp
 import pandas as pd
-import pandas_ta as ta
 from SmartApi import SmartConnect
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
