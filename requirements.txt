@@ -1,1 +1,9 @@
-
+fastapi
+uvicorn
+smartapi-python
+pyotp
+pandas
+pandas-ta
+requests
+logzero
+websocket-client
